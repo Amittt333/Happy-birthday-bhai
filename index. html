@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Bhaiya ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="particles" id="particles"></div>
+
+  <nav>
+    <div class="logo">For <span>Bhaiya ❤️</span></div>
+    <button id="musicBtn">♫ Music</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="badge">✦ A SPECIAL DAY ✦</div>
+
+      <p class="small-title">CELEBRATING SOMEONE SPECIAL</p>
+
+      <h1>Happy Birthday<br>
+        <span>Bhaiya</span> ❤️
+      </h1>
+
+      <p class="subtitle">
+        Today is all about you. May your life always
+        shine brighter than the stars.
+      </p>
+
+      <button class="primary-btn" id="surpriseBtn">
+        Open Your Surprise 🎁
+      </button>
+
+      <div class="cake">🎂</div>
+      <div class="scroll">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <section class="surprise" id="surprise">
+      <div class="section-label">A LITTLE SURPRISE</div>
+      <h2>Something Special For You</h2>
+
+      <div class="gift" id="gift">
+        <div class="gift-lid"></div>
+        <div class="gift-box">🎁</div>
+      </div>
+
+      <button class="primary-btn" id="openGift">
+        Open Gift ✨
+      </button>
+
+      <div class="message" id="message">
+        <h2>Dear Bhaiya ❤️</h2>
+        <p>
+          Aap sirf mere bhai nahi, meri life ke
+          sabse special person ho.
+          Aapka support, pyaar aur guidance mere
+          liye bahut important hai.
+          Bhagwan aapko hamesha khush rakhe,
+          success de aur aapke saare sapne poore kare.
+        </p>
+        <h3>Happy Birthday Bhaiya! ❤️</h3>
+      </div>
+    </section>
+
+    <section class="memories">
+      <div class="section-label">BEAUTIFUL MOMENTS</div>
+      <h2>Our Memories 📸</h2>
+
+      <div class="gallery">
+        <img src="assets/bhaiya1.jpg" alt="Memory 1">
+        <img src="assets/bhaiya2.jpg" alt="Memory 2">
+        <img src="assets/bhaiya3.jpg" alt="Memory 3">
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="heart">💖</div>
+      <h1>Keep Shining,<br><span>Bhaiya!</span></h1>
+      <p>Stay Blessed. Stay Happy. Stay Amazing.</p>
+      <h2>Once Again, Happy Birthday! 🎂</h2>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop>
+    <source src="assets/birthday-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
