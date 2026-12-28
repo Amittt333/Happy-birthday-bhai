@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday | Royal Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Luxury Feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="assets/Safar(m4a).m4a" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h2 class="gold-text reveal-text">A Royal Celebration Awaits...</h2>
+            <button id="enter-btn">Enter the Experience</button>
+        </div>
+    </div>
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <button id="music-toggle">🎵 Play Music</button>
+    </div>
+
+    <!-- Main Content (Hidden initially) -->
+    <div id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="glitter-text">Happy Birthday, <span id="friend-name">[Insert Friend's Name]</span>!</h1>
+                <p class="subtitle">Celebrating a friendship that is truly timeless.</p>
+                <div class="scroll-indicator">↓ Scroll to explore ↓</div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="gallery-section">
+            <h2 class="section-title">Golden Moments</h2>
+            <div class="gallery-container">
+                <div class="photo-card">
+                    <img src="assets/photo1.jpg" alt="Memory 1">
+                    <div class="card-overlay"><span>Pure Joy</span></div>
+                </div>
+                <div class="photo-card">
+                    <img src="assets/photo2.jpg" alt="Memory 2">
+                    <div class="card-overlay"><span>Unforgettable</span></div>
+                </div>
+                <div class="photo-card">
+                    <img src="assets/photo3.jpg" alt="Memory 3">
+                    <div class="card-overlay"><span>Forever Bond</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Friendship Memories Section -->
+        <section class="memories-section">
+            <h2 class="section-title">Our Journey</h2>
+            <div class="memories-grid">
+                <div class="memory-item reveal">
+                    <div class="gold-icon">✦</div>
+                    <p>From the first conversation to the endless laughs, every moment with you has been a treasure.</p>
+                </div>
+                <div class="memory-item reveal">
+                    <div class="gold-icon">✦</div>
+                    <p>The way we support each other through every storm makes this bond unbreakable.</p>
+                </div>
+                <div class="memory-item reveal">
+                    <div class="gold-icon">✦</div>
+                    <p>Here is to more adventures, more secrets, and a lifetime of happiness together.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Message Section -->
+        <section class="message-section">
+            <div class="message-card reveal">
+                <h2 class="gold-text">My Special Wish for You</h2>
+                <div class="message-content">
+                    <!-- EDIT YOUR MESSAGE BELOW THIS LINE -->
+                    <p id="birthday-message">
+                        "Dear [Friend's Name], you are more than just a friend; you are family. 
+                        May your day be as brilliant as your smile and as beautiful as your heart. 
+                        I am so proud of the person you are becoming. Keep shining, keep dreaming, 
+                        and remember that I am always here for you. Happy Birthday!"
+                    </p>
+                    <!-- EDIT YOUR MESSAGE ABOVE THIS LINE -->
+                </div>
+                <div class="gold-divider"></div>
+            </div>
+        </section>
+
+        <!-- Surprise Section (Cake & Gift) -->
+        <section class="surprise-section">
+            <h2 class="section-title">A Royal Surprise</h2>
+            <div class="surprise-container">
+                <div class="cake-container" id="cake">
+                    <div class="candle"></div>
+                    <div class="cake-top"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+                <div class="gift-container" id="gift">
+                    <div class="gift-box"></div>
+                    <div class="gift-ribbon"></div>
+                </div>
+            </div>
+            <button id="surprise-btn">Reveal the Magic</button>
+        </section>
+
+        <footer>
+            <p class="gold-text">Made with ❤️ for my Best Friend</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
